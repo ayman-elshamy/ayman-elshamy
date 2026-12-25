@@ -30,8 +30,7 @@ I believe the best way to learn software development is by building, experimenti
 
 - Android Studio
 - Git & GitHub
-- Room
-- ViewModel
+
 
 ---
 
